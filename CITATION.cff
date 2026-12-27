@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+title: "BW-SKAB-PRISM: Hydraulic-Electrical Conservation Physics, 5-Family Causal Cross-Sensor Normal Behavior Ensemble, and Sidak Split-Conformal Alarm Governance on Official SKAB (34 Experiments)"
+message: "If you use this software or benchmark results, please cite this repository."
+type: software
+authors:
+  - family-names: Coleman
+    given-names: Theo
+    affiliation: "BespokeWorks AI Ltd, Birmingham, United Kingdom"
+repository-code: "https://github.com/c1theo/BW-SKAB-PRISM"
+url: "https://bespokeworks.ai"
+license: MIT
+date-released: "2026-12-27"
+keywords:
+  - skab-benchmark
+  - industrial-anomaly-detection
+  - fluid-loop-phm
+  - bernoulli-physics
+  - normal-behavior-modeling
+  - causal-tcn
+  - page-cusum
+  - conformal-prediction
+  - predictive-maintenance
